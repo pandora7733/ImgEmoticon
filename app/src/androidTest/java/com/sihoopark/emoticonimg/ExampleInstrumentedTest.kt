@@ -1,4 +1,4 @@
-package com.kraftonjunlge5zz.emoticonimg
+package com.sihoopark.emoticonimg
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -19,6 +19,6 @@ class ExampleInstrumentedTest {
     fun useAppContext() {
         // Context of the app under test.
         val appContext = InstrumentationRegistry.getInstrumentation().targetContext
-        assertEquals("com.kraftonjunlge5zz.emoticonimg", appContext.packageName)
+        assertEquals("com.sihoopark.emoticonimg", appContext.packageName)
     }
 }

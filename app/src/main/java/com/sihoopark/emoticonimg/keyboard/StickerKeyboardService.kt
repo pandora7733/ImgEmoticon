@@ -1,4 +1,4 @@
-package com.kraftonjunlge5zz.emoticonimg.keyboard
+package com.sihoopark.emoticonimg.keyboard
 
 import android.content.Intent
 import android.inputmethodservice.InputMethodService
@@ -20,12 +20,12 @@ import androidx.savedstate.SavedStateRegistry
 import androidx.savedstate.SavedStateRegistryController
 import androidx.savedstate.SavedStateRegistryOwner
 import androidx.savedstate.setViewTreeSavedStateRegistryOwner
-import com.kraftonjunlge5zz.emoticonimg.MainActivity
-import com.kraftonjunlge5zz.emoticonimg.data.Sticker
-import com.kraftonjunlge5zz.emoticonimg.data.StickerStore
-import com.kraftonjunlge5zz.emoticonimg.data.copyToClipboard
-import com.kraftonjunlge5zz.emoticonimg.data.insertIntoEditor
-import com.kraftonjunlge5zz.emoticonimg.ui.theme.EmoticonImgTheme
+import com.sihoopark.emoticonimg.MainActivity
+import com.sihoopark.emoticonimg.data.Sticker
+import com.sihoopark.emoticonimg.data.StickerStore
+import com.sihoopark.emoticonimg.data.copyToClipboard
+import com.sihoopark.emoticonimg.data.insertIntoEditor
+import com.sihoopark.emoticonimg.ui.theme.EmoticonImgTheme
 import kotlinx.coroutines.delay
 
 /**

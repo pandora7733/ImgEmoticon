@@ -1,4 +1,4 @@
-package com.kraftonjunlge5zz.emoticonimg.ui
+package com.sihoopark.emoticonimg.ui
 
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.layout.Arrangement
@@ -30,8 +30,8 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import com.kraftonjunlge5zz.emoticonimg.R
-import com.kraftonjunlge5zz.emoticonimg.data.Sticker
+import com.sihoopark.emoticonimg.R
+import com.sihoopark.emoticonimg.data.Sticker
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

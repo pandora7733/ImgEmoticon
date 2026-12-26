@@ -1,4 +1,4 @@
-package com.kraftonjunlge5zz.emoticonimg.keyboard
+package com.sihoopark.emoticonimg.keyboard
 
 import android.annotation.SuppressLint
 import androidx.compose.foundation.layout.Arrangement
@@ -31,9 +31,9 @@ import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import com.kraftonjunlge5zz.emoticonimg.R
-import com.kraftonjunlge5zz.emoticonimg.data.Sticker
-import com.kraftonjunlge5zz.emoticonimg.ui.StickerGrid
+import com.sihoopark.emoticonimg.R
+import com.sihoopark.emoticonimg.data.Sticker
+import com.sihoopark.emoticonimg.ui.StickerGrid
 
 @SuppressLint("ConfigurationScreenWidthHeight") // The window here is the keyboard, not the screen.
 @Composable

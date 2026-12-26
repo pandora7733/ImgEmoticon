@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.kraftonjunlge5zz.emoticonimg"
+    namespace = "com.sihoopark.emoticonimg"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.kraftonjunlge5zz.emoticonimg"
+        applicationId = "com.sihoopark.emoticonimg"
         minSdk = 31
         targetSdk = 37
         versionCode = 1

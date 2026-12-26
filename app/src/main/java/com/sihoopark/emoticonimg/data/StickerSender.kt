@@ -1,4 +1,4 @@
-package com.kraftonjunlge5zz.emoticonimg.data
+package com.sihoopark.emoticonimg.data
 
 import android.content.ClipData
 import android.content.ClipDescription

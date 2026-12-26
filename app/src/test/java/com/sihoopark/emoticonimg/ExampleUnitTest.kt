@@ -1,4 +1,4 @@
-package com.kraftonjunlge5zz.emoticonimg
+package com.sihoopark.emoticonimg
 
 import org.junit.Test
 

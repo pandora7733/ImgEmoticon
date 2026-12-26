@@ -1,4 +1,4 @@
-package com.kraftonjunlge5zz.emoticonimg.data
+package com.sihoopark.emoticonimg.data
 
 import android.annotation.SuppressLint
 import android.content.Context

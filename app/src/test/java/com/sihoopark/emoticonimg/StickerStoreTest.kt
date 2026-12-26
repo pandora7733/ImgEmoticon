@@ -1,9 +1,9 @@
-package com.kraftonjunlge5zz.emoticonimg
+package com.sihoopark.emoticonimg
 
 import android.graphics.BitmapFactory
 import android.graphics.Color
 import android.net.Uri
-import com.kraftonjunlge5zz.emoticonimg.data.StickerStore
+import com.sihoopark.emoticonimg.data.StickerStore
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertArrayEquals
 import org.junit.Assert.assertEquals

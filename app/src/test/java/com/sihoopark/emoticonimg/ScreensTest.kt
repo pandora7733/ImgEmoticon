@@ -1,4 +1,4 @@
-package com.kraftonjunlge5zz.emoticonimg
+package com.sihoopark.emoticonimg
 
 import android.graphics.Bitmap
 import android.graphics.Canvas
@@ -16,11 +16,11 @@ import androidx.compose.ui.test.performTouchInput
 import coil3.ImageLoader
 import coil3.SingletonImageLoader
 import coil3.annotation.DelicateCoilApi
-import com.kraftonjunlge5zz.emoticonimg.data.Sticker
-import com.kraftonjunlge5zz.emoticonimg.data.StickerStore
-import com.kraftonjunlge5zz.emoticonimg.keyboard.KeyboardPanel
-import com.kraftonjunlge5zz.emoticonimg.ui.LibraryScreen
-import com.kraftonjunlge5zz.emoticonimg.ui.theme.EmoticonImgTheme
+import com.sihoopark.emoticonimg.data.Sticker
+import com.sihoopark.emoticonimg.data.StickerStore
+import com.sihoopark.emoticonimg.keyboard.KeyboardPanel
+import com.sihoopark.emoticonimg.ui.LibraryScreen
+import com.sihoopark.emoticonimg.ui.theme.EmoticonImgTheme
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals

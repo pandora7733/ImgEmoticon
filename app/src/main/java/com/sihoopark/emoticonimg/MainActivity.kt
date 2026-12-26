@@ -1,4 +1,4 @@
-package com.kraftonjunlge5zz.emoticonimg
+package com.sihoopark.emoticonimg
 
 import android.content.Intent
 import android.net.Uri
@@ -18,11 +18,11 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.lifecycleScope
-import com.kraftonjunlge5zz.emoticonimg.data.Sticker
-import com.kraftonjunlge5zz.emoticonimg.data.StickerStore
-import com.kraftonjunlge5zz.emoticonimg.data.copyToClipboard
-import com.kraftonjunlge5zz.emoticonimg.ui.LibraryScreen
-import com.kraftonjunlge5zz.emoticonimg.ui.theme.EmoticonImgTheme
+import com.sihoopark.emoticonimg.data.Sticker
+import com.sihoopark.emoticonimg.data.StickerStore
+import com.sihoopark.emoticonimg.data.copyToClipboard
+import com.sihoopark.emoticonimg.ui.LibraryScreen
+import com.sihoopark.emoticonimg.ui.theme.EmoticonImgTheme
 import kotlinx.coroutines.launch
 
 class MainActivity : ComponentActivity() {

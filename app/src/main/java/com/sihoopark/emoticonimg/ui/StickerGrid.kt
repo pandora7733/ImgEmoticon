@@ -1,4 +1,4 @@
-package com.kraftonjunlge5zz.emoticonimg.ui
+package com.sihoopark.emoticonimg.ui
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.combinedClickable
@@ -34,8 +34,8 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
-import com.kraftonjunlge5zz.emoticonimg.R
-import com.kraftonjunlge5zz.emoticonimg.data.Sticker
+import com.sihoopark.emoticonimg.R
+import com.sihoopark.emoticonimg.data.Sticker
 
 @Composable
 fun StickerGrid(

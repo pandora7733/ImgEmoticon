@@ -1,4 +1,4 @@
-package com.kraftonjunlge5zz.emoticonimg.ui.theme
+package com.sihoopark.emoticonimg.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

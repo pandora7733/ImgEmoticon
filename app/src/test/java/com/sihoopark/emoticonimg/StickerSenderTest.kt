@@ -1,4 +1,4 @@
-package com.kraftonjunlge5zz.emoticonimg
+package com.sihoopark.emoticonimg
 
 import android.content.ClipboardManager
 import android.os.Bundle
@@ -7,11 +7,11 @@ import android.view.inputmethod.BaseInputConnection
 import android.view.inputmethod.EditorInfo
 import android.view.inputmethod.InputConnection
 import android.view.inputmethod.InputContentInfo
-import com.kraftonjunlge5zz.emoticonimg.data.Sticker
-import com.kraftonjunlge5zz.emoticonimg.data.StickerStore
-import com.kraftonjunlge5zz.emoticonimg.data.contentUri
-import com.kraftonjunlge5zz.emoticonimg.data.copyToClipboard
-import com.kraftonjunlge5zz.emoticonimg.data.insertIntoEditor
+import com.sihoopark.emoticonimg.data.Sticker
+import com.sihoopark.emoticonimg.data.StickerStore
+import com.sihoopark.emoticonimg.data.contentUri
+import com.sihoopark.emoticonimg.data.copyToClipboard
+import com.sihoopark.emoticonimg.data.insertIntoEditor
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertArrayEquals
 import org.junit.Assert.assertEquals
