@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">emoticonImg</string>
+    <string name="keyboard_name">emoticonImg 이미지 키보드</string>
+
+    <string name="library_title">내 이모티콘</string>
+    <string name="add_images">이미지 추가</string>
+    <string name="sticker_description">이모티콘 %1$d</string>
+    <string name="empty_title">아직 이모티콘이 없어요</string>
+    <string name="empty_body">자주 쓰는 이미지를 추가해 두면 채팅에서 바로 꺼내 쓸 수 있어요.</string>
+
+    <string name="setup_title">채팅창에서 바로 쓰기</string>
+    <string name="setup_body">이미지 키보드를 켜 두면, 채팅 중에 키보드를 바꿔서 이미지를 탭하는 것만으로 입력할 수 있어요.</string>
+    <string name="setup_action">키보드 켜기</string>
+    <string name="choose_keyboard">키보드 선택</string>
+
+    <string name="selected_count">%1$d개 선택</string>
+    <string name="cancel_selection">선택 취소</string>
+    <string name="delete">삭제</string>
+    <string name="cancel">취소</string>
+    <string name="delete_title">이모티콘 %1$d개를 삭제할까요?</string>
+    <string name="delete_body">이 앱에서만 지워지고, 갤러리의 원본은 그대로 남아요.</string>
+
+    <string name="copied">복사했어요. 채팅창에 붙여넣으세요.</string>
+    <string name="copied_unsupported">이 입력창엔 바로 넣을 수 없어 복사했어요. 길게 눌러 붙여넣어 보세요.</string>
+    <string name="import_failed">이미지 %1$d개를 불러오지 못했어요.</string>
+
+    <string name="keyboard_switch_back">원래 키보드로 돌아가기</string>
+    <string name="keyboard_backspace">지우기</string>
+</resources>
